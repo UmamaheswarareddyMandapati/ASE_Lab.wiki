@@ -4,5 +4,7 @@ Screen shots:
 
 analytics graph:
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab1/Documentation/analytics_graph.PNG)
+ClassDiagram
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab1/Documentation/ClassDiagram.PNG)
 
 

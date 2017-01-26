@@ -2,3 +2,7 @@ Question: Draw a class diagram for online chat application in which user can sha
 
 Screen shots:
 
+analytics graph:
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab1/Documentation/analytics_graph.PNG)
+
+

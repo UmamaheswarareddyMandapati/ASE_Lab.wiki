@@ -1,0 +1,7 @@
+Create Wireframes and web application with atleast 3 pages:
+Login:Create 2 buttons Login,Register.
+1)On clicking register buttonpage needs to transition to register page
+2)On clicking login,it navigates to home page
+
+(Ans)Done creating wireframes for login,signin and home.
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab2/Documentation/Directions%20wireframe.PNG)

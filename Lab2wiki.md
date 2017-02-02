@@ -5,3 +5,6 @@ Login:Create 2 buttons Login,Register.
 
 (Ans)Done creating wireframes for login,signin and home.
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab2/Documentation/Directions%20wireframe.PNG)
+
+Loginpage wireframe
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab2/Documentation/LogIn%20wireframe.PNG)

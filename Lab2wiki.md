@@ -13,3 +13,14 @@ Loginpage wireframe
 
 signup wireframe
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab2/Documentation/SignUp%20wireframe.PNG)
+
+home screenshots for placeauto complete and directions
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab2/Documentation/Placeautocomplete.PNG)
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab2/Documentation/direcandweather.PNG)
+
+
+screenshot for loginpage
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab2/Documentation/loginpage.PNG)
+
+screenshot for signuppage
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab2/Documentation/Signup%20page.PNG)

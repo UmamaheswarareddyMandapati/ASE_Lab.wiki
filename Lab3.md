@@ -10,3 +10,7 @@ a)Done with the mashup using given web service
 
 sentiment for text
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab3/Documentation/sentiment%20screenshot.PNG)
+
+Wireframes that are created during the process are:
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab3/Documentation/facebook%20wireframe.PNG)
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab3/Documentation/speech%20analysis%20wireframe.PNG)

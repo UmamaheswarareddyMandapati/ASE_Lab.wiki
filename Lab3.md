@@ -7,3 +7,6 @@ a)created login page and also login using facebook.
 2.Client Side Mash Up Create a Mashup application using at least Two Web Services (refer to the web services from the following link). One of them should be from the list of knowledge services.
 a)Done with the mashup using given web service 
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab3/Documentation/textanalysis%20screenshot.PNG)
+
+sentiment for text
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab3/Documentation/sentiment%20screenshot.PNG)

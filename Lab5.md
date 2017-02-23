@@ -29,3 +29,7 @@ icon can be replaced with required picture from galary
 replaced pic is as shown in screenshot
 
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab5/Documentation/registerpage.jpeg)
+
+
+The location is displayed if register button is clicked. it is as below:
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab5/Documentation/location.jpeg)

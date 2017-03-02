@@ -27,3 +27,17 @@ The yellow cube can be touched and then gets disappeared
 
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab6/Documentation/Lab6.7.jpeg)
 
+
+
+
+2)Create an innovative application and deploy it on smart watch emulator.
+
+The screenshots of application deployed on smartwatch emulator are as follows
+Initial page after deployment is shown below 
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab6/Documentation/lab6.1.PNG)
+
+
+After completing the frequency of words the output is as shown in the screenshot
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab6/Documentation/lab6.2.PNG)

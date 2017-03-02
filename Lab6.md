@@ -25,4 +25,5 @@ If the screen is placed at certain angle then cube occurs yellow which can be to
 
 The yellow cube can be touched and then gets disappeared
 
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab6/Documentation/Lab6.7.jpeg)
 

@@ -84,3 +84,15 @@ Address and location of restaurant is shown:
 Location on maps is shown:
 
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab7/Documentation/13.PNG)
+
+Yslow captures for all the html pages are as shown 
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab8/Documentation/18.png)
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab8/Documentation/19.png)
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab8/Documentation/20.png)
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab8/Documentation/21.png)
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab8/Documentation/22.png)

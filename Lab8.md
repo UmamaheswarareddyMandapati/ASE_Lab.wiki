@@ -4,9 +4,10 @@
 
 Assignment:
 
-1.Create a basic login with 2 buttons “Login” and “Register” On clicking “Login” button, user should be navigated to “Home” page On clicking “Register” button, user should be navigated to “Registration”
-
-2.Home page should have a Mashup using at least Two Web Services(refer to the web services from the following link). One of them should be from the list of knowledge services and they should be different from the two services you used in the Lab 3 assignment.
+Extend your application created in Lab tutorial 7 with the following: 
+1.Use at least one cordova plugin related to your project  
+2.Use Yslow to analyse the performance of all your html 
+3.Deploy your application to your android device
 
 Below are the screenshots that describe the flow of the application.
 

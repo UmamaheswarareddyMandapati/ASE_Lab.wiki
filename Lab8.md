@@ -25,7 +25,11 @@ If username or password are given wrong or not at all given error message is dis
 
 The implementaion for corodova plugin is as shown.It uses geolocation corodova plugin
 
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab8/Documentation/14.PNG)
 
+clicking on the get your coordinates we get the coordinates as shown 
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab8/Documentation/15.PNG)
 
 After login we are directed to page where restaurants nearby are shown:
 

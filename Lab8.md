@@ -23,6 +23,10 @@ If username or password are given wrong or not at all given error message is dis
 
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab7/Documentation/3.PNG)
 
+The implementaion for corodova plugin is as shown.It uses geolocation corodova plugin
+
+
+
 After login we are directed to page where restaurants nearby are shown:
 
 ![]( https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab7/Documentation/4.PNG)

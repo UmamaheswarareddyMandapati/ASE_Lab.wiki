@@ -65,6 +65,14 @@ Registration page:
 
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab7/Documentation/10.jpeg)
 
+The implementation of cordonova plugon is as follows
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab8/Documentation/16.PNG)
+
+clicking get coordinates button it is as follows
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab8/Documentation/17.PNG)
+
 List of restaurants nearby are displayed after login:
 
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab7/Documentation/11.PNG)

@@ -24,15 +24,15 @@ then searching any image giving away url
 
 clicking on image would give us the required url
 
-https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab9/Documentation/Capture3.PNG
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab9/Documentation/Capture3.PNG)
 
 copying the url in get tags page
 
-https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab9/Documentation/Capture4.PNG
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab9/Documentation/Capture4.PNG)
 
 once we click the get tags button we get all the tags along with the speech 
 
-https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab9/Documentation/Capture5.PNG
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab9/Documentation/Capture5.PNG)
 
 code for conversion of text to speech is as follows
 

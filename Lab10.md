@@ -49,6 +49,36 @@ MONGODB WHEN TWO STUDENT DETAILS ARE ADDED
 
 HOME SCREEN WHEN CLICKED ON VIEW DETAILS
 
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/userspagewithusersname.png)
 
+Admin can also delete the student from the Home screen, the deleted student is also removed from Mongo DB and the user is not displayed in Home screen.
 
+STUDENT ID IS GIVEN TO DELETE AND ON SUCCESSFUL DELETION THIS PAGE OCCURS
 
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/Screenshot%20(155).png)
+
+UPDATED STUDENT LIST AFTER DELETION
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/Screenshot%20(156).png)
+
+Apart from adding new students, admin can update the student details too. The updated details will be stored in Mongo DB and the same in displayed in Home Screen also.
+
+UPDATE STUDENT DETAILS HERE
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/Screenshot%20(162).png)
+
+ON SUCCESSFUL UPDATE SCREEN IS REDIRECTED TO 
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/Screenshot%20(161).png)
+
+UPDATED STUDENT DETAILS ARE REFLECTED ON THE HOME SCREEN
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/userspagewithusersname.png)
+
+REFERENCES:
+
+http://stackoverflow.com
+
+https://mlab.com
+
+https://aws.amazon.com/

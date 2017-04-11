@@ -21,3 +21,34 @@ Once the application is deployed successfully in AWS a link is generated. Throug
 
 Sample-env.daun2apqcc.us-west-2.elasticbeanstalk.com
 
+Once the link is access the user can see login page, where the admin has to login with valid email id and password as shown below. If the user has not entered any details then validation will thrown to user.
+
+ADMIN LOGIN SCREEN
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/Screenshot%20(159).png)
+
+LOGIN PAGE WITH VALID DETAILS
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/Screenshot%20(160).png)
+
+Once the admin is logged in successfully, the admin can view student details which are fetched from MongoDB. So initially the connection is made to MongoDB by specifying the respective Collection Name. (Mongo URL: mongodb://mahesh:mahesh123@ds035613.mlab.com:35613/grocery_database). If there are no details then null values are displayed in Home screen.
+
+To add student details, admin has to successfully login to the application. Here the admin has to enter student details and once submits the form the details are stored in Mongo DB and the same is displayed in Home screen
+
+REGISTER STUDENT DETAILS HERE
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/Screenshot%20(157).png)
+
+ADDING ANOTHER STUDENT DETAILS
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/studentdetails2.png)
+
+MONGODB WHEN TWO STUDENT DETAILS ARE ADDED
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/Screenshot%20(158).png)
+
+HOME SCREEN WHEN CLICKED ON VIEW DETAILS
+
+
+
+

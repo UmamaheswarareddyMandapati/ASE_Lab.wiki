@@ -23,6 +23,10 @@ Sample-env.daun2apqcc.us-west-2.elasticbeanstalk.com
 
 Once the link is access the user can see login page, where the admin has to login with valid email id and password as shown below. If the user has not entered any details then validation will thrown to user.
 
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/Screenshot%20(5).png)
+
+![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/Screenshot%20(6).png)
+
 ADMIN LOGIN SCREEN
 
 ![](https://github.com/UmamaheswarareddyMandapati/ASE_Lab/blob/master/Lab10/Documentation/Screenshot%20(159).png)
